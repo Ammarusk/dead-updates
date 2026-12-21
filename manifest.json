@@ -1,1 +1,1 @@
-{"version": "0.2.2", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.2.2.pck", "file_size": 847936, "sha256": "797194191efa099ea92316a387f2e314951d33bae81010f54751792c068d1ba7", "minimum_base_version": "0.1.0", "release_notes": "Fix ground pickup, launcher auto-restart after update"}
+{"version": "0.2.3", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.2.3.pck", "file_size": 902624, "sha256": "bb7c2a2829f273f33fc0b3da83a35f5025a552fbbbaf97fb602171499446152a", "minimum_base_version": "0.1.0", "release_notes": "Launcher icon: orange moon over pines"}
