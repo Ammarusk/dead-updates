@@ -1,1 +1,1 @@
-{"version": "1.0.7", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.7.pck", "file_size": 21568, "sha256": "8eb51e7f1a5b0479c87990437bd1a23d172ed1ac33e4345a9f5e3ae70fe61599", "minimum_base_version": "0.1.0", "release_notes": "Restore original rocks, faster stamina"}
+{"version": "1.0.8", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.8.pck", "file_size": 1411008, "sha256": "7581de31d31336fe05ad21662ea5b279b3dd08b4dfc487b0e39038846877d3f2", "minimum_base_version": "0.1.0", "release_notes": "Stone pack main rock"}
