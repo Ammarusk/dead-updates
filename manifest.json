@@ -1,1 +1,1 @@
-{"version": "0.8.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.8.0.pck", "file_size": 22016, "sha256": "34d595a3443c2b46e832333864167a06b631e7c4a65a834012b16eaba1c96ecd", "minimum_base_version": "0.1.0", "release_notes": "Chapter 13 Save and Load"}
+{"file_size":22528,"minimum_base_version":"0.1.0","patch_url":"https://ammarusk.github.io/dead-updates/patch_0.8.1.pck","release_notes":"Chapter 13 save fixes: buildings save/restore, launcher cannot overwrite save","sha256":"6b3449edf0c8df6ab6037e3706b8ae2a57523bc2897539c6af1abfa49c7ea127","version":"0.8.1"}
