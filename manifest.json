@@ -1,1 +1,1 @@
-{"version": "0.8.4", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.8.4.pck", "file_size": 23968, "sha256": "24610a8967c1b0c73e11510c4620ed6603112e8dc626b137887992b5461769b2", "minimum_base_version": "0.1.0", "release_notes": "SaveSystem boot fix from chunk manager"}
+{"version": "0.8.5", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.8.5.pck", "file_size": 24096, "sha256": "df805a17e7dc50723878d44ae202b523fd690bb3959302921905e273d181b135", "minimum_base_version": "0.1.0", "release_notes": "Player spawn above terrain on load"}
