@@ -1,1 +1,1 @@
-{"version": "0.9.8", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.9.8.pck", "file_size": 1967232, "sha256": "674e84607682aa06f191dbba687b2b77331b5b29fcd054d2e118e6ad3ca8e3d9", "minimum_base_version": "0.1.0", "release_notes": "Dark navy water"}
+{"version": "0.9.9", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.9.9.pck", "file_size": 1967296, "sha256": "86f1d1c74e7fb4a2ade856af3652e9d529cf736cd21e296b7be0045aa6edc3ba", "minimum_base_version": "0.1.0", "release_notes": "Death control lock, death screen on top"}
