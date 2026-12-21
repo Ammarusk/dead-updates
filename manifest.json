@@ -1,1 +1,1 @@
-{"version": "0.7.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.7.1.pck", "file_size": 895648, "sha256": "5d74f54c7df5d3155d382e20feabd84f1f39fdaf3d1dd627b6d2dee07312a449", "minimum_base_version": "0.1.0", "release_notes": "Remove test label"}
+{"version": "0.7.2", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.7.2.pck", "file_size": 896736, "sha256": "18f72a115b3a5ad18094160f2365c24e4be1d36f74cfd2bdda3320c03c0f34d7", "minimum_base_version": "0.1.0", "release_notes": "replace_files explicit, version HUD"}
