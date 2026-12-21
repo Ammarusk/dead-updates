@@ -1,1 +1,1 @@
-{"version": "0.4.7", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.4.7.pck", "file_size": 889312, "sha256": "27973071b00371159c79d1d766e278889f9a87eaf803396047057c98cded0de1", "minimum_base_version": "0.1.0", "release_notes": "ProcessPhoenix real restart"}
+{"version": "0.4.8", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.4.8.pck", "file_size": 889312, "sha256": "8e83b88b0b850f1a4786d7ff03fc676b14c9b864a2ef53c38b30a6cbbd664229", "minimum_base_version": "0.1.0", "release_notes": "Phoenix restart with intent, app icon"}
