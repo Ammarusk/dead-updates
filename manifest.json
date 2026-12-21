@@ -1,1 +1,1 @@
-{"version": "1.1.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.1.0.pck", "file_size": 31360, "sha256": "8eb77eec4e2e33177513d3edf97a16b224763b180475485068ab2b9c1864f197", "minimum_base_version": "0.1.0", "release_notes": "BUILD 1.1.0 TEST marker, UI scripts verified"}
+{"version": "1.1.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.1.1.pck", "file_size": 1410752, "sha256": "4d126906c13b980cb31a7412dfb7ad53324a91f62106245794a53f55ea8c80a1", "minimum_base_version": "0.1.0", "release_notes": "UI parse fix, stone rock centred"}
