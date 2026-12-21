@@ -1,1 +1,1 @@
-{"version": "0.7.2", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.7.2.pck", "file_size": 896736, "sha256": "18f72a115b3a5ad18094160f2365c24e4be1d36f74cfd2bdda3320c03c0f34d7", "minimum_base_version": "0.1.0", "release_notes": "replace_files explicit, version HUD"}
+{"version": "0.7.3", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.7.3.pck", "file_size": 2178752, "sha256": "87d3848ae5851b37fe970c99f3a0948be60fbf2aca83e2a886e4060af06ed9da", "minimum_base_version": "0.1.0", "release_notes": "DREAD ground detail textures"}
