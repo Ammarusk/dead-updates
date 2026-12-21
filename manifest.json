@@ -1,1 +1,1 @@
-{"version": "1.0.9", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.9.pck", "file_size": 1411008, "sha256": "5e6a23755967b68db948dfac11de5d53b93401c316bbb73d13863e9442659a48", "minimum_base_version": "0.1.0", "release_notes": "Death panel no longer covers HUD"}
+{"version": "1.1.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.1.0.pck", "file_size": 31360, "sha256": "8eb77eec4e2e33177513d3edf97a16b224763b180475485068ab2b9c1864f197", "minimum_base_version": "0.1.0", "release_notes": "BUILD 1.1.0 TEST marker, UI scripts verified"}
