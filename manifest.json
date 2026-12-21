@@ -1,1 +1,1 @@
-{"version": "0.4.5", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.4.5.pck", "file_size": 889536, "sha256": "46048f1330d79fa17615a07d5ffbee5aea8dab2b8b80f11cd97fe032a74b83f4", "minimum_base_version": "0.1.0", "release_notes": "Fix white terrain and missing trees"}
+{"version": "0.4.6", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.4.6.pck", "file_size": 889504, "sha256": "c117cdd2859faacb865c405f3427261ac4d069f7d1641c399de7534454d7fff0", "minimum_base_version": "0.1.0", "release_notes": "Ground colour fix, fewer trees for FPS"}
