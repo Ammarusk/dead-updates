@@ -1,1 +1,1 @@
-{"version": "1.0.8", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.8.pck", "file_size": 1411008, "sha256": "7581de31d31336fe05ad21662ea5b279b3dd08b4dfc487b0e39038846877d3f2", "minimum_base_version": "0.1.0", "release_notes": "Stone pack main rock"}
+{"version": "1.0.9", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.9.pck", "file_size": 1411008, "sha256": "5e6a23755967b68db948dfac11de5d53b93401c316bbb73d13863e9442659a48", "minimum_base_version": "0.1.0", "release_notes": "Death panel no longer covers HUD"}
