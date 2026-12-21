@@ -1,1 +1,1 @@
-{"version": "0.8.5", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.8.5.pck", "file_size": 24096, "sha256": "df805a17e7dc50723878d44ae202b523fd690bb3959302921905e273d181b135", "minimum_base_version": "0.1.0", "release_notes": "Player spawn above terrain on load"}
+{"version": "0.8.6", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.8.6.pck", "file_size": 24000, "sha256": "f3f37d7e5cf8fd2232e77ea2973c686edf095482c33036379bf1e7926c899357", "minimum_base_version": "0.1.0", "release_notes": "HUD cleanup, crouch tap/hold, continuous attack"}
