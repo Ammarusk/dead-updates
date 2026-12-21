@@ -1,1 +1,1 @@
-{"version": "0.9.5", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.9.5.pck", "file_size": 1967488, "sha256": "62c974b5d3daa03f3d654080cdcf2484bd43e01161ee84b4cc3d49ddc243e973", "minimum_base_version": "0.1.0", "release_notes": "Water specular blowout fix"}
+{"version": "0.9.6", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.9.6.pck", "file_size": 1967232, "sha256": "abafd3940491f3b08120ddae40cc84808d75d4110253071e77fa317dcb964cbc", "minimum_base_version": "0.1.0", "release_notes": "Simple unshaded blue water shader"}
