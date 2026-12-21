@@ -1,1 +1,1 @@
-{"version": "0.9.9", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.9.9.pck", "file_size": 1967296, "sha256": "86f1d1c74e7fb4a2ade856af3652e9d529cf736cd21e296b7be0045aa6edc3ba", "minimum_base_version": "0.1.0", "release_notes": "Death control lock, death screen on top"}
+{"version": "1.0.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.0.pck", "file_size": 1967296, "sha256": "2a56f77245ef7c41dba178f52cb8b4660246c037348b0b0a65ee5b4ea0c0f285", "minimum_base_version": "0.1.0", "release_notes": "More lakes lower terrain"}
