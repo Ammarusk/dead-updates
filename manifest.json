@@ -1,1 +1,1 @@
-{"version": "0.2.3", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.2.3.pck", "file_size": 902624, "sha256": "bb7c2a2829f273f33fc0b3da83a35f5025a552fbbbaf97fb602171499446152a", "minimum_base_version": "0.1.0", "release_notes": "Launcher icon: orange moon over pines"}
+{"version": "0.2.4", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.2.4.pck", "file_size": 847936, "sha256": "1dac66cd412bb24ee6ed4cd8b92082d3156280864e23a7db5ec76b4cb9134203", "minimum_base_version": "0.1.0", "release_notes": "Remove launcher icon"}
