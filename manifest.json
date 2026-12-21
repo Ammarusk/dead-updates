@@ -1,1 +1,1 @@
-{"version": "0.2.5", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.2.5.pck", "file_size": 848416, "sha256": "5a6ae958f02d1efd0c20f0e19fac69e458f5b4f7599123c7bb1241fe86fd6bb5", "minimum_base_version": "0.1.0", "release_notes": "Real auto-restart: relaunch app after update, icon removed"}
+{"version": "0.3.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.3.0.pck", "file_size": 860672, "sha256": "c8750a2c44cb6a2762c7083da1cf0e800f26dca748820413d3926cb14bf8b9ca", "minimum_base_version": "0.1.0", "release_notes": "Chapter 12: Base Building"}
