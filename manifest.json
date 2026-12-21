@@ -1,1 +1,1 @@
-{"version": "0.8.3", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.8.3.pck", "file_size": 23680, "sha256": "68664a98b7c16cb75ec95c463e76ce1ee4f1ec2989058364f8fb34c1fcfca63a", "minimum_base_version": "0.1.0", "release_notes": "Save diagnostics readback, roof foundation snap"}
+{"version": "0.8.4", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.8.4.pck", "file_size": 23968, "sha256": "24610a8967c1b0c73e11510c4620ed6603112e8dc626b137887992b5461769b2", "minimum_base_version": "0.1.0", "release_notes": "SaveSystem boot fix from chunk manager"}
