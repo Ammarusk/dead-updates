@@ -1,1 +1,1 @@
-{"version": "0.8.9", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.8.9.pck", "file_size": 582528, "sha256": "a62dc2cdd202c9c6d4dc7439f45550b3ff9026d50fc8ef954766ea04d9fab69a", "minimum_base_version": "0.1.0", "release_notes": "Deformed tree with texture"}
+{"version": "0.9.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.9.0.pck", "file_size": 1958944, "sha256": "7b424ecb92083caab3e4d673da259242b3ff3d4077cebfb9bcdef1f2e7795a4f", "minimum_base_version": "0.1.0", "release_notes": "Seamless animated water from owner textures"}
