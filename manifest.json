@@ -1,1 +1,1 @@
-{"version": "0.2.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.2.0.pck", "file_size": 842816, "sha256": "c524172489c336f230471d4676fc5ab006cf4e88ad4ed88cab795b61a289ebf1", "minimum_base_version": "0.1.0", "release_notes": "Chapter 11: Crafting system"}
+{"version": "0.2.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.2.1.pck", "file_size": 843232, "sha256": "3caac34a1225c48e981fa3cce07c631c58667e0940c3859c46d8dde0c1207203", "minimum_base_version": "0.1.0", "release_notes": "Fix crafting scripts loading in patch (remap files)"}
