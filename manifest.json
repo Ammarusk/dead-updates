@@ -1,1 +1,1 @@
-{"version": "0.6.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.6.0.pck", "file_size": 895616, "sha256": "64c8d88875611d67ec3a6d3d8e788e970640a76841954bd98ddc3718be970ed0", "minimum_base_version": "0.1.0", "release_notes": "Embedded terrain shader, sunset sky, dark orange UI"}
+{"version": "0.7.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.7.0.pck", "file_size": 895840, "sha256": "f38eb736d52e20eba74d559e81948b46bab3b69cbf67ff1c248f4c7f7f88f1fc", "minimum_base_version": "0.1.0", "release_notes": "BUILD 0.7.0 TEST label"}
