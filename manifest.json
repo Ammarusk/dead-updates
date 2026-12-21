@@ -1,1 +1,1 @@
-{"version": "0.9.3", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.9.3.pck", "file_size": 1967456, "sha256": "7f5e8dd0b25cba1b8b72ecbaaa3ec1e74099c9081df1d9ce0db82b34a3d41dd8", "minimum_base_version": "0.1.0", "release_notes": "HUD restoration fix"}
+{"version": "0.9.4", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.9.4.pck", "file_size": 1967488, "sha256": "4b13d39cec4d5947b18ad39ebe552212733e1cfc275f9da5dcea2a89cf482af6", "minimum_base_version": "0.1.0", "release_notes": "Blue water fix"}
