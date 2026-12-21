@@ -1,1 +1,1 @@
-{"version": "1.0.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.1.pck", "file_size": 16254336, "sha256": "2ed40b3dfce70176fec652d96ff3b3fa3b463111d2a059d062f99ebd7beabca4", "minimum_base_version": "0.1.0", "release_notes": "Log cabins scattered"}
+{"version": "1.0.2", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.2.pck", "file_size": 16254368, "sha256": "221fdbef161ed83d83d9876635596964471bf2b02cde388f51d7f67fae0c372c", "minimum_base_version": "0.1.0", "release_notes": "Cabin ground level fix"}
