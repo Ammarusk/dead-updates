@@ -1,1 +1,1 @@
-{"version": "1.0.6", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.6.pck", "file_size": 20096, "sha256": "24ef439cf613579e09146cde4bc6a9dde8bb9f24c9d48c66154a3e8f0ea852b3", "minimum_base_version": "0.1.0", "release_notes": "Chapter 14 slim rock band fix"}
+{"version": "1.0.7", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.0.7.pck", "file_size": 21568, "sha256": "8eb51e7f1a5b0479c87990437bd1a23d172ed1ac33e4345a9f5e3ae70fe61599", "minimum_base_version": "0.1.0", "release_notes": "Restore original rocks, faster stamina"}
