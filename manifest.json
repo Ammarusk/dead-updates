@@ -1,1 +1,1 @@
-{"version": "1.1.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.1.1.pck", "file_size": 1410752, "sha256": "4d126906c13b980cb31a7412dfb7ad53324a91f62106245794a53f55ea8c80a1", "minimum_base_version": "0.1.0", "release_notes": "UI parse fix, stone rock centred"}
+{"version": "1.1.2", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.1.2.pck", "file_size": 31360, "sha256": "8d273985d04b75bae3eeba883c5f4c3769c2aa528b88b060a6f1d87663f60724", "minimum_base_version": "0.1.0", "release_notes": "MultiMesh AABB culling fix, more rocks"}
