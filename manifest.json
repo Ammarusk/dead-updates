@@ -1,1 +1,1 @@
-{"version": "0.5.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.5.0.pck", "file_size": 894208, "sha256": "3a5688ffb969dd23ae94ef0c45191cb0a3b1b44739d66ed1a88a1d0c9b66a464", "minimum_base_version": "0.1.0", "release_notes": "Procedural terrain shader, gritty atmosphere, dark UI"}
+{"version": "0.5.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_0.5.1.pck", "file_size": 894208, "sha256": "ee11fdb7d466c50f1120feda1f0e97c2b09e1e0b308e293dd6c93033151e017f", "minimum_base_version": "0.1.0", "release_notes": "Darker gritty terrain shader"}
