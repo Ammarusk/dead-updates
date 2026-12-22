@@ -1,1 +1,1 @@
-{"version": "1.4.8", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.8.pck", "file_size": 640832, "sha256": "8547b7f8eb33b428612d5634add817abbed8054d647f887c843fd0f62cbf82ba", "minimum_base_version": "1.2.0", "release_notes": "Respawn HUD refresh health full"}
+{"version": "1.4.9", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.9.pck", "file_size": 641312, "sha256": "5fb66fcfac80d61704dd27abeb1a00fb8113e532810df7cebe7f5c5721b59e15", "minimum_base_version": "1.2.0", "release_notes": "Chapter14 region name notification"}
