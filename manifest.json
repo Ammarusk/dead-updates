@@ -1,1 +1,1 @@
-{"version": "1.1.4", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.1.4.pck", "file_size": 43680, "sha256": "a2e1fa063b707c77e3f1c4196bb3e9501911d55df2638b6cf8c0efee8a34597f", "minimum_base_version": "0.1.0", "release_notes": "Guaranteed rocks near spawn"}
+{"version": "1.2.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.2.1.pck", "file_size": 46880, "sha256": "d8613c17cc55f7a51220de93fe7c3c1cba2325fbff0617cc6c6af24ddbddd76d", "minimum_base_version": "1.2.0", "release_notes": "Craft recipes fix, cabin entrance steps, tree material"}
