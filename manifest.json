@@ -1,1 +1,1 @@
-{"version": "1.5.3", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.3.pck", "file_size": 644384, "sha256": "f6b920a83ed938abb3b2d3b3d34459a1c792ea32f368f8cdcbe5cbda2668b83c", "minimum_base_version": "1.2.0", "release_notes": "FLY button actually inserted verified"}
+{"version": "1.5.4", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.4.pck", "file_size": 644160, "sha256": "a8599aaeb78be235f603d696026eabc515b569c5ea384bf6522bf34b9710df8b", "minimum_base_version": "1.2.0", "release_notes": "Floating big terrain landmark removed"}
