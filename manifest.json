@@ -1,1 +1,1 @@
-{"version": "1.4.6", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.6.pck", "file_size": 642272, "sha256": "266da0d13c2b40cb81f2035f56592cc4a0ecdfb74b9b2ff1bcc2f522ed2c3b5e", "minimum_base_version": "1.2.0", "release_notes": "Log cabins removed"}
+{"version": "1.4.7", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.7.pck", "file_size": 640672, "sha256": "ca702e88ea80da9d26f7f11885bcc4b96189a42c12ad47911bf746b480105542", "minimum_base_version": "1.2.0", "release_notes": "Deformed trees and boulder landmarks removed"}
