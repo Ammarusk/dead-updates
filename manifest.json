@@ -1,1 +1,1 @@
-{"version": "1.5.2", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.2.pck", "file_size": 644128, "sha256": "7e486cc42279e21a881400d64ead7ac42be85c5ff0dd3487183c0a191cab380a", "minimum_base_version": "1.2.0", "release_notes": "Temporary FLY button fast travel test"}
+{"version": "1.5.3", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.3.pck", "file_size": 644384, "sha256": "f6b920a83ed938abb3b2d3b3d34459a1c792ea32f368f8cdcbe5cbda2668b83c", "minimum_base_version": "1.2.0", "release_notes": "FLY button actually inserted verified"}
