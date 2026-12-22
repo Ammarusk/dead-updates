@@ -1,1 +1,1 @@
-{"version": "1.4.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.1.pck", "file_size": 641760, "sha256": "c7ff70d013420ab8a8bd4df9a2f3313887455491d8baefb5e54cde50e9dd78b9", "minimum_base_version": "1.2.0", "release_notes": "Loading screen threaded load tips fade"}
+{"version": "1.4.2", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.2.pck", "file_size": 642720, "sha256": "df392eadf2413f38bbc48ca7a3eefd12f9739ac66444d69dff8c77e39c0f651b", "minimum_base_version": "1.2.0", "release_notes": "Loading screen scene included"}
