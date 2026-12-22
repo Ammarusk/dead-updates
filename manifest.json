@@ -1,1 +1,1 @@
-{"version": "1.5.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.0.pck", "file_size": 641248, "sha256": "36612e9c3901935b2d8f2c5bcd1dfe83c950d8f3268ab8df4253b232ececfd60", "minimum_base_version": "1.2.0", "release_notes": "HUD restored parse fix, region notification kept"}
+{"version": "1.5.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.1.pck", "file_size": 641312, "sha256": "c11ecb00b8ac90ccbd2548961ff6deb4e0b3b035d92c9431d9f71ce3c6546bd3", "minimum_base_version": "1.2.0", "release_notes": "HUD parse fix verified"}
