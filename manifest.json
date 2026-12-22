@@ -1,1 +1,1 @@
-{"version": "1.5.5", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.5.pck", "file_size": 648992, "sha256": "0e7ef2e1c7d0a5c31885c8a8d61f602d92fedabdd1eec9e695e170bb36788dcc", "minimum_base_version": "1.2.0", "release_notes": "DOWN button, snow biome lower threshold"}
+{"version": "1.5.6", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.6.pck", "file_size": 649024, "sha256": "b961a411c16d482eeae4ee91eeb46c05dc740b341fa84ac9583fd6f5ff361e1b", "minimum_base_version": "1.2.0", "release_notes": "Terrain texture no longer washes biome colors"}
