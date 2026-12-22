@@ -1,1 +1,1 @@
-{"version": "1.7.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.7.1.pck", "file_size": 68576, "sha256": "5139a5240beb2d02f64fd55ecf055ee777960a7d4e14562fe42e7ac3fca999eb", "minimum_base_version": "1.6.3", "release_notes": "Horizon fog blend, visibility 220m"}
+{"version": "1.7.2", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.7.2.pck", "file_size": 69824, "sha256": "073fc2be7883215dc7d79e3b6b9841b18c8c2a9733eb436ed9568fe7f7e16a6c", "minimum_base_version": "1.6.3", "release_notes": "Distance fog biome LOD shadow optimization"}
