@@ -1,1 +1,1 @@
-{"version": "1.4.0", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.0.pck", "file_size": 638400, "sha256": "30f533b00b98a377471d9f3e1348787f5f308024944ff2060d5b0006c668c3b2", "minimum_base_version": "1.2.0", "release_notes": "Builder script included, USE unstuck works"}
+{"version": "1.4.1", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.1.pck", "file_size": 641760, "sha256": "c7ff70d013420ab8a8bd4df9a2f3313887455491d8baefb5e54cde50e9dd78b9", "minimum_base_version": "1.2.0", "release_notes": "Loading screen threaded load tips fade"}
