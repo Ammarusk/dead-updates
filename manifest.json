@@ -1,1 +1,1 @@
-{"version": "1.2.7", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.2.7.pck", "file_size": 48512, "sha256": "0d7e412d68facfb2211137f795913e45bfba043f9d7378c1431cb183e3a90d60", "minimum_base_version": "1.2.0", "release_notes": "Cabin/tree visibility tighter, landmark shadows off"}
+{"version": "1.2.8", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.2.8.pck", "file_size": 48512, "sha256": "66a503cb7a690651e8f2fc6f2284bbc4e2c13abd03fdd3a69a771d23f3813193", "minimum_base_version": "1.2.0", "release_notes": "MultiMesh AABB tightened to chunk"}
