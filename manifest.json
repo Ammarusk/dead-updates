@@ -1,1 +1,1 @@
-{"version": "1.5.4", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.4.pck", "file_size": 644160, "sha256": "a8599aaeb78be235f603d696026eabc515b569c5ea384bf6522bf34b9710df8b", "minimum_base_version": "1.2.0", "release_notes": "Floating big terrain landmark removed"}
+{"version": "1.5.5", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.5.5.pck", "file_size": 648992, "sha256": "0e7ef2e1c7d0a5c31885c8a8d61f602d92fedabdd1eec9e695e170bb36788dcc", "minimum_base_version": "1.2.0", "release_notes": "DOWN button, snow biome lower threshold"}
