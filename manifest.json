@@ -1,1 +1,1 @@
-{"version": "1.4.5", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.5.pck", "file_size": 643264, "sha256": "6c601ee3bdc2e85027e5596f283ea52536efcc9c5365d97ae3642bd61d43dfcd", "minimum_base_version": "1.2.0", "release_notes": "Play fixed direct loading screen, cabin walls inset"}
+{"version": "1.4.6", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.6.pck", "file_size": 642272, "sha256": "266da0d13c2b40cb81f2035f56592cc4a0ecdfb74b9b2ff1bcc2f522ed2c3b5e", "minimum_base_version": "1.2.0", "release_notes": "Log cabins removed"}
