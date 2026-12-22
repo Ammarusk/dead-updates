@@ -1,1 +1,1 @@
-{"version": "1.2.8", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.2.8.pck", "file_size": 48512, "sha256": "66a503cb7a690651e8f2fc6f2284bbc4e2c13abd03fdd3a69a771d23f3813193", "minimum_base_version": "1.2.0", "release_notes": "MultiMesh AABB tightened to chunk"}
+{"version": "1.2.9", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.2.9.pck", "file_size": 631552, "sha256": "194af4bc14c4e69fcd9b9b20291c94d9f74ff288e095b750218c80834f9b4857", "minimum_base_version": "1.2.0", "release_notes": "Stone and fern models decimated"}
