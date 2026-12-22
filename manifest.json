@@ -1,1 +1,1 @@
-{"version": "1.4.7", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.7.pck", "file_size": 640672, "sha256": "ca702e88ea80da9d26f7f11885bcc4b96189a42c12ad47911bf746b480105542", "minimum_base_version": "1.2.0", "release_notes": "Deformed trees and boulder landmarks removed"}
+{"version": "1.4.8", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.4.8.pck", "file_size": 640832, "sha256": "8547b7f8eb33b428612d5634add817abbed8054d647f887c843fd0f62cbf82ba", "minimum_base_version": "1.2.0", "release_notes": "Respawn HUD refresh health full"}
