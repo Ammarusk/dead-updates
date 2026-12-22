@@ -1,1 +1,1 @@
-{"version": "1.6.6", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.6.6.pck", "file_size": 67168, "sha256": "578a7d8c9aed81a95806569070401187f6c1da012ec1297d87b7e5d50f359de9", "minimum_base_version": "1.6.3", "release_notes": "URGENT world falling fix chunk throttle removed"}
+{"version": "1.6.7", "patch_url": "https://ammarusk.github.io/dead-updates/patch_1.6.7.pck", "file_size": 67264, "sha256": "793b25c912770ed1cd7eafccd1f6860e56bd95bde3c8d762ea1b6fe6ace2c6a8", "minimum_base_version": "1.6.3", "release_notes": "Rescue teleport if falling under world"}
